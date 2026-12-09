@@ -12,8 +12,10 @@ Kano is agentic product management in your own GitHub repo. Learn more at [kano.
 
 1. Download `Kano-arm64.dmg` from the [latest release](https://github.com/kanopm/releases/releases/latest).
 2. Open it and drag **Kano** to **Applications**.
-3. Open Kano. It is not signed by an Apple developer yet, so the first time macOS says it cannot verify the
-   developer: open **System Settings → Privacy & Security**, scroll down and click **Open Anyway** next to Kano.
+3. Open Kano. The app is signed and notarized by Apple, so it opens like any other app.
+
+Versions before 0.7.3 were not notarized: macOS asked you to allow them in **System Settings → Privacy & Security
+→ Open Anyway**. Install the latest version instead.
 
 ## Requirements
 
